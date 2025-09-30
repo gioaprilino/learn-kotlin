@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FoodActivity">
+    
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:id="@+id/imageDash"
+        android:scaleType="fitXY"
+        android:src="@drawable/resto"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daftar Makanan Cafe Gio Aprilino"
+        android:layout_below="@+id/imageDash"
+        android:id="@+id/titleFood"
+        android:textColor="@color/red"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:textSize="22sp"
+        android:layout_marginTop="20dp"/>
+
+    <ListView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/listFood"
+        android:layout_marginTop="30dp"
+        android:layout_below="@id/titleFood"
+        tools:listitem="@layout/food_item"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:listSelector="@color/lgree"/>
+
+</RelativeLayout>
